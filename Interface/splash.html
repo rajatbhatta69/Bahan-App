@@ -3,9 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="/Interface/css/style.css">
+    <script src="/Interface/js/app.js"></script>
     <title>Bahan</title>
 </head>
 <body>
+    <div class="container">
+        <div class="logoContainer">
+            <img src="/Assets/Logo Light.png" alt=""  id="logoImage">
+        </div>
+        <div class="inputOptionsContainer">
+            <div class="locationInput">
+                <!-- <input type="text" id="fromLocation" class="inputBox" placeholder="From: "> -->
+                 <select name="fromLocation" id="fromLocation" class="inputBox">
+                    <option value="default" class="option" selected>From</option>
+                    <option value="Koteshwor" class="option">Koteshwor</option>
+                    <option value="Chabahil" class="option">Chabahil</option>
+                    <option value="Jamal" class="option">Jamal</option>
+                    <option value="Baneshwor" class="option">Baneshwor</option>
+                    <option value="Baneshwor" class="option">Banasthali</option>
+                 </select>
+
+                <select name="toLocation" id="toLocation" class="inputBox">
+                    <option value="default" class="option" >To</option>
+                    <option value="Koteshwor" class="option">Koteshwor</option>
+                    <option value="Chabahil" class="option">Chabahil</option>
+                    <option value="Jamal" class="option">Jamal</option>
+                    <option value="Baneshwor" class="option">Baneshwor</option>
+                 </select>
+
+                <!-- <div class="locationOptions">
+                    <option value="Koteshwor" class="option">Koteshwor</option>
+                    <option value="Chabahil" class="option">Chabahil</option>
+                    <option value="Jamal" class="option">Jamal</option>
+                    <option value="Baneshwor" class="option">Baneshwor</option>
+                </div> -->
+            </div>
+            <button class="findRoutesBtn">Find Routes & Buses</button>
+        </div>
+
+    </div>
     
 </body>
 </html>
