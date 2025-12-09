@@ -4,46 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="/Interface/css/style.css">
+    <link rel="stylesheet" href="/Interface/css/splash-style.css">
     <script src="/Interface/js/app.js"></script>
     <title>Bahan</title>
 </head>
 <body>
-    <div class="container">
-        <div class="logoContainer">
-            <img src="/Assets/Logo Light.png" alt=""  id="logoImage">
-        </div>
-        <div class="inputOptionsContainer">
-            <div class="locationInput">
-                <!-- <input type="text" id="fromLocation" class="inputBox" placeholder="From: "> -->
-                 <select name="fromLocation" id="fromLocation" class="inputBox">
-                    <option value="default" class="option" selected>From</option>
-                    <option value="Koteshwor" class="option">Koteshwor</option>
-                    <option value="Chabahil" class="option">Chabahil</option>
-                    <option value="Jamal" class="option">Jamal</option>
-                    <option value="Baneshwor" class="option">Baneshwor</option>
-                    <option value="Baneshwor" class="option">Banasthali</option>
-                 </select>
+    <header>
 
-                <select name="toLocation" id="toLocation" class="inputBox">
-                    <option value="default" class="option" >To</option>
-                    <option value="Koteshwor" class="option">Koteshwor</option>
-                    <option value="Chabahil" class="option">Chabahil</option>
-                    <option value="Jamal" class="option">Jamal</option>
-                    <option value="Baneshwor" class="option">Baneshwor</option>
-                 </select>
-
-                <!-- <div class="locationOptions">
-                    <option value="Koteshwor" class="option">Koteshwor</option>
-                    <option value="Chabahil" class="option">Chabahil</option>
-                    <option value="Jamal" class="option">Jamal</option>
-                    <option value="Baneshwor" class="option">Baneshwor</option>
-                </div> -->
+        <div class="container">
+            <div class="logoContainer">
+                <img src="/Assets/Logo Light.png" alt=""  id="logoImage">
             </div>
-            <button class="findRoutesBtn">Find Routes & Buses</button>
-        </div>
+            
+            <div class="inputContainer">
+                <div class="inputOptionsContainer">
+                    <div class="locationInput">
+                        <!-- <input type="text" id="fromLocation" class="inputBox" placeholder="From: "> -->
+                         <select name="fromLocation" id="fromLocation" class="inputBox">
+                            <option value="default" class="option" selected>From</option>
+                            <option value="Koteshwor" class="option">Koteshwor</option>
+                            <option value="Chabahil" class="option">Chabahil</option>
+                            <option value="Jamal" class="option">Jamal</option>
+                            <option value="Baneshwor" class="option">Baneshwor</option>
+                            <option value="Banasthali" class="option">Banasthali</option>
+                         </select>
+        
+                        <select name="toLocation" id="toLocation" class="inputBox">
+                            <option value="default" class="option" >To</option>
+                            <option value="Koteshwor" class="option">Koteshwor</option>
+                            <option value="Chabahil" class="option">Chabahil</option>
+                            <option value="Jamal" class="option">Jamal</option>
+                            <option value="Baneshwor" class="option">Baneshwor</option>
+                            <option value="Banasthali" class="option">Banasthali</option>
+                         </select>
+                    </div>
+                    <button class="findRoutesBtn">Find Routes & Buses</button>
+                </div>
+                
+                <div class="signup-signin">
+                    <a href="signup.html" class="signup-signin-btn">Signup
+                    </a>
+                    <p>/</p>
+                    <a href="/Interface/login.html" class="signup-signin-btn">Signin</a>
+                </div>
 
-    </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- <footer>
+        <div class="copyright">
+            <p>Copyright | All Rights Reserved</p>
+        </div>
+    </footer> -->
     
 </body>
 </html>
